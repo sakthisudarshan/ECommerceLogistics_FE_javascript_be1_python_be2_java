@@ -1,8 +1,11 @@
 # Global E-Commerce Logistics & Delivery Fulfillment Platform
 
-**Repository / Branch Name**: `ECommerceLogistics_FE_JavaScript_22.0.0_BE1_Python_3.12_BE2_Java_21`
-**Target Account**: `https://github.com/sakthisudarshan`
+## Version Matrix
 
-- Frontend: `frontend_javascript` (JavaScript_22.0.0)
-- Backend 1: `backend1_python` (Python_3.12)
-- Backend 2: `backend2_java` (Java_21)
+- JavaScript frontend: Node.js 18 — NOT RUNTIME VERIFIED
+- Python Backend 1: 3.11 — VERIFIED
+- Java Backend 2: 11 — NOT RUNTIME VERIFIED
+- Integration: NOT RUNTIME VERIFIED
+- Branch: `FE_nodejs18_BE1_python311_BE2_java11`
+
+Connected workflow: order dashboard -> fulfillment orchestration -> carrier route planning. The golden placeholder APIs were corrected while preserving the declared product.
