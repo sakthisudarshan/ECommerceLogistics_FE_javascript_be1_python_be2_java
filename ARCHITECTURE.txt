@@ -1,2 +1,1 @@
-Real-World Domain Architecture (Global E-Commerce Logistics & Delivery Fulfillment Platform):
-  backend1_python + backend2_java -> frontend_javascript
+Order flow: frontend_javascript (Node 26) -> backend1_python (3.11) -> backend2_java (25).
