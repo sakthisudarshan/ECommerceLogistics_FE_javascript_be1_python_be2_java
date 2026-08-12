@@ -1,5 +1,1 @@
-{
-  "name": "ecommercelogistics-frontend-js",
-  "version": "1.0.0",
-  "type": "module"
-}
+{"name":"ecommerce-logistics-frontend","version":"1.0.0","private":true,"main":"src/app.js","scripts":{"start":"node src/app.js","test":"node test/app.test.js"},"engines":{"node":">=24 <25"}}
